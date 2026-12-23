@@ -1,0 +1,17 @@
+log:
+  url: https://data.4tu.nl/file/34c3f44b-3101-4ea9-8281-e38905c68b8d/f3aec4f7-d52c-4217-82f4-57d719a8298c
+  md5: 10b37a2f78e870d78406198403ff13d2
+  file: data/bpi2017.xes.gz      # 29.7 MB, not stored in this repository
+
+split: 2016-07-01                # the reminder day is chosen on applications before this day and tested on later ones
+reminder_days: [7, 10, 12, 14, 16, 18, 21, 25]
+reminder_share: 0.6667           # remind on the first day when this share of the still-silent would end up cancelled
+seed: 11
+trains: 90                       # real applications replayed on the page
+train_weeks: ["2016-03-01", "2016-03-15"]
+
+# RBI limits. Read on rbi.org.in on 23 December 2026. Check the current version before real use.
+policy:
+  income_limit: 300000           # yearly household income for a microfinance loan (Microfinance Directions 2022, 3.1)
+  repayment_cap: 0.50            # share of monthly household income that all repayments may take (same, 5.1 and 5.2)
+  cooling_off_days: 1            # shortest cooling-off period for a digital loan (Digital Lending Directions 2025, 10)
