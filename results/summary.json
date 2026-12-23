@@ -1,0 +1,295 @@
+{
+ "outcomes": [
+  {
+   "outcome": "paid",
+   "apps": 17228,
+   "median_days": 14.82269304976852
+  },
+  {
+   "outcome": "cancelled",
+   "apps": 10431,
+   "median_days": 31.614387719907405
+  },
+  {
+   "outcome": "denied",
+   "apps": 3752,
+   "median_days": 14.087508310185184
+  },
+  {
+   "outcome": "open",
+   "apps": 98,
+   "median_days": null
+  }
+ ],
+ "time_split": {
+  "application and offer": 1.4099383868308495,
+  "waiting for customer": 9.711548715337564,
+  "checking papers": 2.9286115493283407,
+  "papers missing": 4.061665229705197
+ },
+ "send_backs": {
+  "checked": 21870,
+  "sent_back": 15003,
+  "paid": [
+   {
+    "times": 0,
+    "loans": 4581,
+    "median_days": 11.141988171296298
+   },
+   {
+    "times": 1,
+    "loans": 7666,
+    "median_days": 14.576320613425926
+   },
+   {
+    "times": 2,
+    "loans": 3471,
+    "median_days": 19.53532965277778
+   },
+   {
+    "times": 3,
+    "loans": 1088,
+    "median_days": 24.249136961805554
+   },
+   {
+    "times": 4,
+    "loans": 422,
+    "median_days": 28.917947586805557
+   }
+  ]
+ },
+ "what_if": [
+  {
+   "share": 0,
+   "loans": 0,
+   "careful": 14.822693049768517,
+   "hopeful": 14.822693049768517
+  },
+  {
+   "share": 10,
+   "loans": 1245,
+   "careful": 14.59435907986111,
+   "hopeful": 14.524580214120371
+  },
+  {
+   "share": 20,
+   "loans": 2562,
+   "careful": 14.08344754050926,
+   "hopeful": 13.987637679398148
+  },
+  {
+   "share": 30,
+   "loans": 3898,
+   "careful": 13.893885596064816,
+   "hopeful": 13.78566861689815
+  },
+  {
+   "share": 40,
+   "loans": 5168,
+   "careful": 13.716685121527778,
+   "hopeful": 13.494074641203703
+  },
+  {
+   "share": 50,
+   "loans": 6423,
+   "careful": 13.442251689814817,
+   "hopeful": 13.009186221064816
+  },
+  {
+   "share": 60,
+   "loans": 7616,
+   "careful": 13.065935572916665,
+   "hopeful": 12.818517673611112
+  },
+  {
+   "share": 70,
+   "loans": 8902,
+   "careful": 12.895804380787036,
+   "hopeful": 12.590945943287037
+  },
+  {
+   "share": 80,
+   "loans": 10177,
+   "careful": 12.740491053240742,
+   "hopeful": 12.108519606481483
+  },
+  {
+   "share": 90,
+   "loans": 11417,
+   "careful": 12.574154421296296,
+   "hopeful": 11.931401273148147
+  },
+  {
+   "share": 100,
+   "loans": 12647,
+   "careful": 12.189985491898147,
+   "hopeful": 11.767135046296296
+  }
+ ],
+ "timer": {
+  "silent": 9362,
+  "by_timer": 7232
+ },
+ "reminder": {
+  "day": 14,
+  "early": [
+   {
+    "day": 7,
+    "silent": 9409,
+    "cancelled": 3885,
+    "replied_by": 0.4453306410903584
+   },
+   {
+    "day": 10,
+    "silent": 7044,
+    "cancelled": 3809,
+    "replied_by": 0.6757193336698637
+   },
+   {
+    "day": 12,
+    "silent": 6276,
+    "cancelled": 3775,
+    "replied_by": 0.7490156486622918
+   },
+   {
+    "day": 14,
+    "silent": 5507,
+    "cancelled": 3747,
+    "replied_by": 0.8236244321049975
+   },
+   {
+    "day": 16,
+    "silent": 5002,
+    "cancelled": 3721,
+    "replied_by": 0.8718828874305906
+   },
+   {
+    "day": 18,
+    "silent": 4708,
+    "cancelled": 3704,
+    "replied_by": 0.8998485613326602
+   },
+   {
+    "day": 21,
+    "silent": 4365,
+    "cancelled": 3683,
+    "replied_by": 0.9323573952549218
+   },
+   {
+    "day": 25,
+    "silent": 4085,
+    "cancelled": 3666,
+    "replied_by": 0.958303886925795
+   }
+  ],
+  "late": {
+   "day": 14,
+   "silent": 6646,
+   "cancelled": 4436,
+   "replied_by": 0.8148586901336944
+  },
+  "late_cancelled": 5102
+ },
+ "acceptance": [
+  {
+   "code": "AT-01",
+   "rule": "An application ends once: paid, denied or cancelled.",
+   "tested": 31411,
+   "broken": 1,
+   "passed": false
+  },
+  {
+   "code": "AT-02",
+   "rule": "A paid loan has exactly one accepted offer.",
+   "tested": 17228,
+   "broken": 0,
+   "passed": true
+  },
+  {
+   "code": "AT-03",
+   "rule": "An offer is accepted only after it was sent and came back signed.",
+   "tested": 17228,
+   "broken": 0,
+   "passed": true
+  },
+  {
+   "code": "AT-04",
+   "rule": "Payment is released within one minute of the accepted offer.",
+   "tested": 17228,
+   "broken": 0,
+   "passed": true
+  },
+  {
+   "code": "AT-05",
+   "rule": "When an application ends, no offer stays open.",
+   "tested": 42815,
+   "broken": 0,
+   "passed": true
+  },
+  {
+   "code": "AT-06",
+   "rule": "The instalments of an offer add up to at least the amount lent.",
+   "tested": 42995,
+   "broken": 0,
+   "passed": true
+  },
+  {
+   "code": "AT-07",
+   "rule": "Papers marked missing are checked again before payment.",
+   "tested": 12647,
+   "broken": 4937,
+   "passed": false
+  },
+  {
+   "code": "AT-08",
+   "rule": "The person who made the offer does not approve the payment.",
+   "tested": 17228,
+   "broken": 77,
+   "passed": false
+  }
+ ],
+ "pack": {
+  "bugs": 10,
+  "cases": 12,
+  "found": 10,
+  "draft_cases": 3,
+  "draft_found": 1,
+  "by": {
+   "one earner": [
+    "UAT-05",
+    "UAT-06",
+    "UAT-09"
+   ],
+   "limit typo": [
+    "UAT-05"
+   ],
+   "limit edge": [
+    "UAT-04"
+   ],
+   "collateral": [
+    "UAT-10"
+   ],
+   "old loans": [
+    "UAT-03",
+    "UAT-07",
+    "UAT-08"
+   ],
+   "secured loans": [
+    "UAT-08"
+   ],
+   "cap typo": [
+    "UAT-07",
+    "UAT-08"
+   ],
+   "cap edge": [
+    "UAT-06"
+   ],
+   "facts": [
+    "UAT-11"
+   ],
+   "cooling off": [
+    "UAT-12"
+   ]
+  }
+ }
+}
