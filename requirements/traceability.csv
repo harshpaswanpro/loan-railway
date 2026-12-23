@@ -1,0 +1,19 @@
+requirement,title,test
+US-01,Papers checklist before the first check,not written yet
+US-02,Reminder on day 14 of silence,not written yet
+US-03,No payment while papers are marked missing,AT-07
+US-04,Two people for every payment,AT-08
+US-05,Eligibility limits kept in settings,UAT-01
+US-05,Eligibility limits kept in settings,UAT-02
+US-05,Eligibility limits kept in settings,UAT-03
+US-05,Eligibility limits kept in settings,UAT-04
+US-05,Eligibility limits kept in settings,UAT-05
+US-05,Eligibility limits kept in settings,UAT-06
+US-05,Eligibility limits kept in settings,UAT-07
+US-05,Eligibility limits kept in settings,UAT-08
+US-05,Eligibility limits kept in settings,UAT-09
+US-05,Eligibility limits kept in settings,UAT-10
+US-06,Key facts and a way out,UAT-11
+US-06,Key facts and a way out,UAT-12
+US-07,Who is holding this loan?,not written yet
+US-08,One ending only,AT-01
