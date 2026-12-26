@@ -1,5 +1,7 @@
 # Loan railway
 
+> **Where do loans get stuck?** With the customer. 69% of checked applications went back for missing papers.
+
 [![tests](https://github.com/harshpaswanpro/loan-railway/actions/workflows/ci.yml/badge.svg)](https://github.com/harshpaswanpro/loan-railway/actions/workflows/ci.yml)
 
 Where do loan applications get stuck, and what should be built to fix it? This project follows **31,509 real applications** through a lender's process, tests the business rules on every one, and turns the findings into requirements, user stories and an acceptance test pack.
@@ -102,3 +104,5 @@ Boudewijn van Dongen, *BPI Challenge 2017*, Eindhoven University of Technology, 
 Rules: Reserve Bank of India, [Microfinance Loans Directions, 2022](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12256) and [Digital Lending Directions, 2025](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12848), read on 23 December 2026.
 
 The code is under the MIT License. This is a personal practice project, not connected to any lender.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
